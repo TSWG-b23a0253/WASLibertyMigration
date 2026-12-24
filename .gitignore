@@ -1,22 +1,25 @@
-/bin/
-/target/
 
-/out/
-/build/
-/dist/
-/tmp/
-/temp/
+# Build artifacts
+bin/
+target/
+out/
+build/
+dist/
+tmp/
+temp/
 
-/node_modules/
-/.venv/
-/venv/
-/__pycache__/
-/*.pyc/
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
 
-/*.o
-/*.obj
-/*.exe
-/*.out
+# Native build artifacts
+*.o
+*.obj
+*.exe
+*.out
 
 # Eclipse
 .project
@@ -33,22 +36,16 @@
 !.vscode/
 !.vscode/launch.json
 
-# Windows
+# Windows / WSL
 *:[Zz]one.Identifier
 
 # Java
 *.class
-/classes/
-src/classes/
+classes/
 
 # Go
 *.test
-*.exe
-bin/
 vendor/
-
-# Rust (追加注意：基本targetだけでOK)
-Cargo.lock
 
 # Frontend / Vite
 .vite/
@@ -65,12 +62,12 @@ storybook-static/
 .DS_Store
 Thumbs.db
 
-# Env / secrets（重要）
+# Environment / Secrets
 .env
 .env.*
+!.env.example
 *.pem
 *.key
-*.pem
 *.p12
 *.pfx
 credentials
@@ -80,6 +77,9 @@ id_ed25519
 
 # Docker
 docker-compose.override.yml
+docker-compose.override.yaml
+compose.override.yml
+compose.override.yaml
 
 # Python
 .ipynb_checkpoints/
@@ -88,3 +88,6 @@ docker-compose.override.yml
 *.cache
 *.swp
 *.swo
+
+# IBM Installation Manager / WAS Installer
+/02-WAS-Traditional/installer/

@@ -1,0 +1,23 @@
+name: was-liberty
+
+services:
+  was-liberty:
+
+    # 作成するDockerイメージ
+    image: struts1-was-liberty-java8:local
+
+    # Dockerイメージのビルド設定
+    build:
+      context: ../..
+      dockerfile: 03-WAS-Liberty/docker/Dockerfile
+
+    # コンテナ名
+    container_name: was-liberty-java8
+
+    # ホスト名
+    hostname: was-liberty-java8
+
+    # ポート設定
+    ports:
+      - "127.0.0.1:9081:9080"
+      - "127.0.0.1:9444:9443"

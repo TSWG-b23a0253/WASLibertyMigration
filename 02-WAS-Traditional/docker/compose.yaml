@@ -1,0 +1,28 @@
+name: was-traditional
+
+services:
+  was-traditional:
+
+    # 作成するDockerイメージ
+    image: struts1-was-traditional:local
+
+    # Dockerイメージのビルド設定
+    build:
+      context: ../..
+      dockerfile: 02-WAS-Traditional/docker/Dockerfile
+
+    # コンテナ名
+    container_name: was-traditional
+
+    # ホスト名
+    hostname: was-traditional
+
+    # ポート設定（ローカル検証用）
+    ports:
+      - "127.0.0.1:9043:9043"
+      - "127.0.0.1:9082:9080"
+      - "127.0.0.1:9443:9443"
+
+    # 環境変数
+    environment:
+      ENABLE_BASIC_LOGGING: "true"
