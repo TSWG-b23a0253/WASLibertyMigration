@@ -1,0 +1,16 @@
+name: was-liberty-java25
+
+services:
+  was-liberty-java25:
+    image: struts1-was-liberty-java25-temurin:local
+
+    build:
+      context: ../..
+      dockerfile: 04-Java-Migration/docker/Dockerfile
+
+    container_name: was-liberty-java25
+    hostname: was-liberty-java25
+
+    ports:
+      - "127.0.0.1:9083:9080"
+      - "127.0.0.1:9445:9443"
